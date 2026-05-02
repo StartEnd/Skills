@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17561a35-53ae-4cda-b6c2-89f5def4ceae",
+  "path": "skill-stocktake",
+  "path_key": "skill-stocktake",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

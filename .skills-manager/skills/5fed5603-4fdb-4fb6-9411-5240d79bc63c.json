@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fed5603-4fdb-4fb6-9411-5240d79bc63c",
+  "path": "humanizer",
+  "path_key": "humanizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

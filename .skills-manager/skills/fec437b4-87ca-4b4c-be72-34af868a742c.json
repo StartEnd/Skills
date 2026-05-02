@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fec437b4-87ca-4b4c-be72-34af868a742c",
+  "path": "product-capability",
+  "path_key": "product-capability",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

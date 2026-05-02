@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "41f78ed7-0178-4ab7-af0b-a1165d82caad",
+  "path": "github-issues",
+  "path_key": "github-issues",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

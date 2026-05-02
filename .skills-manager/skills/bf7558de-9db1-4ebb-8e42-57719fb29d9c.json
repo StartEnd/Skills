@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf7558de-9db1-4ebb-8e42-57719fb29d9c",
+  "path": "clip",
+  "path_key": "clip",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

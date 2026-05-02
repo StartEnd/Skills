@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c4b0251-af47-4865-a6e6-3f0a71046b62",
+  "path": "polymarket",
+  "path_key": "polymarket",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

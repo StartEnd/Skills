@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e55d36ce-1ee3-48f7-b5c7-9b23c699443a",
+  "path": "himalaya",
+  "path_key": "himalaya",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4cefb4e-9a5d-48a6-835a-c396d5546607",
+  "path": "model-usage",
+  "path_key": "model-usage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

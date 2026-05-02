@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "35d995ba-2d23-4ace-8aca-f9433aa07b79",
+  "path": "rust-testing",
+  "path_key": "rust-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

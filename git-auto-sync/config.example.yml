@@ -1,0 +1,288 @@
+# Git Auto Sync 配置文件示例
+# 复制此文件到项目根目录并重命名为 .git-auto-sync.yml
+
+# ===================
+# 提交策略配置
+# ===================
+commit:
+  # 提交模式
+  # - auto: AI自动提交,无需询问
+  # - manual: 完全手动,AI不自动提交
+  # - ask: 提交前询问用户确认
+  mode: auto
+
+  # 批量提交相关文件
+  # true: 将相关文件合并为一个commit
+  # false: 每个文件单独commit
+  batch_related: true
+
+  # 使用约定式提交格式
+  # true: 遵循 Conventional Commits 规范
+  # false: 使用简单描述
+  conventional: true
+
+  # 在commit body中包含文件列表
+  include_file_list: false
+
+  # 自动stage所有变更
+  auto_stage: true
+
+# ===================
+# 同步设置
+# ===================
+sync:
+  # 提交后自动推送到远程
+  auto_push: true
+
+  # 默认分支名称
+  default_branch: main
+
+  # 推送前自动拉取远程更新
+  pull_before_push: true
+
+  # 冲突处理策略
+  # - prompt: 提示用户手动处理
+  # - rebase: 自动rebase
+  # - merge: 自动merge
+  conflict_strategy: prompt
+
+  # 推送失败重试次数
+  retry_count: 3
+
+# ===================
+# GitHub仓库设置
+# ===================
+github:
+  # 自动创建GitHub仓库
+  # true: 首次同步时自动创建
+  # false: 需要手动创建
+  auto_create: true
+
+  # 仓库默认可见性
+  # - public: 公开仓库
+  # - private: 私有仓库
+  default_visibility: private
+
+  # 仓库描述模板
+  # {project}: 项目名称
+  # {date}: 创建日期
+  description_template: "AI-assisted project created on {date}"
+
+  # 自动创建仓库时的默认设置
+  auto_create_settings:
+    # 创建README.md
+    create_readme: true
+
+    # 创建.gitignore
+    create_gitignore: true
+
+    # .gitignore模板(如: Node, Python, Go等)
+    gitignore_template: ""
+
+    # 创建LICENSE
+    create_license: false
+
+    # LICENSE类型(如: mit, apache-2.0等)
+    license_type: ""
+
+# ===================
+# 安全检查配置
+# ===================
+security:
+  # 启用敏感文件检测
+  check_sensitive: true
+
+  # 敏感文件模式列表
+  sensitive_patterns:
+    - "\\.env$"
+    - "\\.env\\.local$"
+    - "\\.env\\.production$"
+    - "credentials"
+    - "secret"
+    - "password"
+    - "api[_-]?key"
+    - "private[_-]?key"
+    - "id_rsa$"
+    - "\\.pem$"
+    - "\\.p12$"
+    - "\\.pfx$"
+    - "token"
+
+  # 启用大文件检测
+  check_large_files: true
+
+  # 大文件阈值(字节)
+  # 50MB = 52428800
+  # 100MB = 104857600
+  large_file_threshold: 52428800
+
+  # 检测到敏感文件时的行为
+  # - block: 阻止提交
+  # - warn: 警告但允许提交
+  # - ignore: 忽略
+  sensitive_action: warn
+
+# ===================
+# Commit Message配置
+# ===================
+commit_message:
+  # 自动生成commit message
+  auto_generate: true
+
+  # commit message语言
+  # - zh: 中文
+  # - en: 英文
+  language: zh
+
+  # 类型映射(用于自动检测)
+  type_mapping:
+    new_feature: feat
+    bug_fix: fix
+    documentation: docs
+    code_style: style
+    refactoring: refactor
+    testing: test
+    build_config: chore
+    performance: perf
+
+  # Scope推断规则
+  scope_inference:
+    # 从目录结构推断
+    from_directory: true
+
+    # 从文件名推断
+    from_filename: true
+
+    # 最大scope层级
+    max_depth: 2
+
+  # Subject最大长度
+  subject_max_length: 72
+
+  # Body最大长度
+  body_max_length: 500
+
+# ===================
+# 忽略配置
+# ===================
+ignore:
+  # 额外的忽略模式(补充.gitignore)
+  patterns:
+    - "*.log"
+    - "*.tmp"
+    - "*.swp"
+    - ".DS_Store"
+    - "Thumbs.db"
+    - "node_modules/"
+    - "__pycache__/"
+    - "*.pyc"
+    - ".pytest_cache/"
+    - ".vscode/"
+    - ".idea/"
+
+  # 忽略空白变更
+  ignore_whitespace: false
+
+# ===================
+# 通知配置
+# ===================
+notifications:
+  # 启用通知
+  enabled: false
+
+  # 通知级别
+  # - all: 所有操作
+  # - important: 仅重要操作(提交、推送)
+  # - error: 仅错误
+  level: important
+
+  # 通知方式
+  methods:
+    # 终端通知
+    terminal: true
+
+    # 系统通知
+    system: false
+
+    # Webhook(可选)
+    webhook:
+      enabled: false
+      url: ""
+
+# ===================
+# 高级设置
+# ===================
+advanced:
+  # Git配置
+  git:
+    # 签名提交
+    sign_commits: false
+
+    # GPG密钥ID
+    gpg_key: ""
+
+    # 提交者信息(留空使用全局配置)
+    author_name: ""
+    author_email: ""
+
+  # 钩子脚本
+  hooks:
+    # 提交前钩子
+    pre_commit: ""
+
+    # 提交后钩子
+    post_commit: ""
+
+    # 推送前钩子
+    pre_push: ""
+
+    # 推送后钩子
+    post_push: ""
+
+  # 日志设置
+  logging:
+    # 启用详细日志
+    verbose: false
+
+    # 日志文件路径
+    log_file: ".git-auto-sync.log"
+
+    # 日志级别: debug, info, warn, error
+    level: info
+
+# ===================
+# AI行为配置
+# ===================
+ai_behavior:
+  # AI何时触发自动提交
+  trigger_on:
+    # 单个任务完成
+    task_completed: true
+
+    # 多个相关任务完成
+    batch_tasks_completed: true
+
+    # 用户明确请求
+    explicit_request: true
+
+  # 任务完成判断依据
+  task_completion_indicators:
+    - "TodoWrite标记completed"
+    - "用户表示'完成了'"
+    - "用户要求'提交'"
+
+  # 批量提交阈值
+  # 当完成N个相关任务时触发批量提交
+  batch_threshold: 3
+
+  # 提交时机
+  # - immediate: 立即提交
+  # - deferred: 延迟到合适时机
+  # - ask: 询问用户
+  timing: immediate
+
+  # 报告详细程度
+  # - minimal: 最小化报告
+  # - standard: 标准报告
+  # - detailed: 详细报告
+  report_level: standard

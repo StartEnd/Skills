@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc78663c-fab4-425e-8cd3-21171e41df11",
+  "path": "browser-qa",
+  "path_key": "browser-qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

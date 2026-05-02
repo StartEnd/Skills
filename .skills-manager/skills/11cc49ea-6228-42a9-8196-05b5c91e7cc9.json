@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "11cc49ea-6228-42a9-8196-05b5c91e7cc9",
+  "path": "frontend-patterns",
+  "path_key": "frontend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

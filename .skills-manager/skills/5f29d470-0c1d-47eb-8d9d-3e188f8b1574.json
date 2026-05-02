@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5f29d470-0c1d-47eb-8d9d-3e188f8b1574",
+  "path": "benchmark",
+  "path_key": "benchmark",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

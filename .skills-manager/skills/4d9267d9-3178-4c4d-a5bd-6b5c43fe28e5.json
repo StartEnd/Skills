@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d9267d9-3178-4c4d-a5bd-6b5c43fe28e5",
+  "path": "browser-testing-with-devtools",
+  "path_key": "browser-testing-with-devtools",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

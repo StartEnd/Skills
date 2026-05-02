@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57e8ec75-ddd9-401c-87d7-f4f77cb7e66a",
+  "path": "security-scan",
+  "path_key": "security-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1bc1b033-a37c-4058-afbb-5e747479ecc4",
+  "path": "gan-style-harness",
+  "path_key": "gan-style-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

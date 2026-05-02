@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89edffdc-ffd0-48c8-926c-380e83e19e23",
+  "path": "springboot-patterns",
+  "path_key": "springboot-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

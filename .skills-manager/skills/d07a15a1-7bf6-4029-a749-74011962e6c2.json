@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d07a15a1-7bf6-4029-a749-74011962e6c2",
+  "path": "coding-standards",
+  "path_key": "coding-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

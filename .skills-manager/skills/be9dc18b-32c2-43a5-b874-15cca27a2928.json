@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be9dc18b-32c2-43a5-b874-15cca27a2928",
+  "path": "ideation",
+  "path_key": "ideation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

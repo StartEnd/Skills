@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "42095742-1bfa-4824-99eb-c3eea0330e57",
+  "path": "apple-reminders-2",
+  "path_key": "apple-reminders-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

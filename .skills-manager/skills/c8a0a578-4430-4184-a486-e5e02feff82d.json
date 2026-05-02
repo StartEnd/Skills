@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c8a0a578-4430-4184-a486-e5e02feff82d",
+  "path": "perl-patterns",
+  "path_key": "perl-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

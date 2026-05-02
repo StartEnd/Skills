@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9181fdb7-d9e1-49ac-82b5-9f379808b9d6",
+  "path": "laravel-patterns",
+  "path_key": "laravel-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

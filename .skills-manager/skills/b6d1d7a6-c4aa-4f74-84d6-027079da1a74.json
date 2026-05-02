@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b6d1d7a6-c4aa-4f74-84d6-027079da1a74",
+  "path": "ralphinho-rfc-pipeline",
+  "path_key": "ralphinho-rfc-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

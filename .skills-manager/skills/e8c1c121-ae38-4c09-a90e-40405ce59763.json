@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8c1c121-ae38-4c09-a90e-40405ce59763",
+  "path": "nuxt4-patterns",
+  "path_key": "nuxt4-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

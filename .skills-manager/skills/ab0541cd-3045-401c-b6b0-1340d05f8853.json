@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab0541cd-3045-401c-b6b0-1340d05f8853",
+  "path": "project-flow-ops",
+  "path_key": "project-flow-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

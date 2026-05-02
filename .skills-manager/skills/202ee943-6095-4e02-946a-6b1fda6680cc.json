@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "202ee943-6095-4e02-946a-6b1fda6680cc",
+  "path": "github-pr-workflow",
+  "path_key": "github-pr-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

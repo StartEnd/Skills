@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "be8aac7a-5c03-4115-8746-19329409885b",
+  "path": "design-system",
+  "path_key": "design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

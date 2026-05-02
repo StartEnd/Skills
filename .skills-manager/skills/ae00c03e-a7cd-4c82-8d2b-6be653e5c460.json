@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ae00c03e-a7cd-4c82-8d2b-6be653e5c460",
+  "path": "click-path-audit",
+  "path_key": "click-path-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

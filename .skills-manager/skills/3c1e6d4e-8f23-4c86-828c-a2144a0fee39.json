@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c1e6d4e-8f23-4c86-828c-a2144a0fee39",
+  "path": "repo-scan",
+  "path_key": "repo-scan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

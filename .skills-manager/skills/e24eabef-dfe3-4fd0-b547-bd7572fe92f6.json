@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e24eabef-dfe3-4fd0-b547-bd7572fe92f6",
+  "path": "ai-first-engineering",
+  "path_key": "ai-first-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

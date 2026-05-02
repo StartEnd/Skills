@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da20bfd5-4d54-477e-a174-6fea1d780510",
+  "path": "follow-builders",
+  "path_key": "follow-builders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

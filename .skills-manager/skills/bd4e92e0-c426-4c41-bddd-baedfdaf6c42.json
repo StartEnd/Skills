@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bd4e92e0-c426-4c41-bddd-baedfdaf6c42",
+  "path": "dashboard-builder",
+  "path_key": "dashboard-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

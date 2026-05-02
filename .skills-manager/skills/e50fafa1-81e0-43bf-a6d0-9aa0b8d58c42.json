@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e50fafa1-81e0-43bf-a6d0-9aa0b8d58c42",
+  "path": "airtable",
+  "path_key": "airtable",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

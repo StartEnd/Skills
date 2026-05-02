@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4cd76b4f-806a-4b6a-92a7-cac134af3606",
+  "path": "docker-patterns",
+  "path_key": "docker-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

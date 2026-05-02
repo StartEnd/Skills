@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dd32a860-5075-44a4-904f-9d95df105c1f",
+  "path": "perl-testing",
+  "path_key": "perl-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

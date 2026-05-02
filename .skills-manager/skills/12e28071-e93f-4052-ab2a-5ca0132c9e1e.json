@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "12e28071-e93f-4052-ab2a-5ca0132c9e1e",
+  "path": "springboot-security",
+  "path_key": "springboot-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e4d2dcdb-3d5f-4f3f-83b5-f802311e73a8",
+  "path": "nextjs-turbopack",
+  "path_key": "nextjs-turbopack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ac7f28f6-e4ec-41b5-8b81-8367a720c96b",
+  "path": "bun-runtime",
+  "path_key": "bun-runtime",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

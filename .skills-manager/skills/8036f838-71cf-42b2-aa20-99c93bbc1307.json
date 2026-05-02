@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8036f838-71cf-42b2-aa20-99c93bbc1307",
+  "path": "kotlin-testing",
+  "path_key": "kotlin-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a0a7526-004d-4d80-9772-1ac4e1a5ae75",
+  "path": "llm-wiki",
+  "path_key": "llm-wiki",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

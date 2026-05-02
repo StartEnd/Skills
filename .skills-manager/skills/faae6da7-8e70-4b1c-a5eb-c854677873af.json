@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "faae6da7-8e70-4b1c-a5eb-c854677873af",
+  "path": "skill-comply",
+  "path_key": "skill-comply",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

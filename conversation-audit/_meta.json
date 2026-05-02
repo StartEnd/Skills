@@ -1,0 +1,7 @@
+{
+  "ownerId": "local",
+  "slug": "conversation-audit",
+  "version": "1.0.0",
+  "publishedAt": 1743984000000,
+  "description": "Analyze conversation patterns for recurring issues and generate improvement entries"
+}

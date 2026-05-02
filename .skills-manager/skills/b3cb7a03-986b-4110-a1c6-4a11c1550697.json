@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b3cb7a03-986b-4110-a1c6-4a11c1550697",
+  "path": "codebase-onboarding",
+  "path_key": "codebase-onboarding",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

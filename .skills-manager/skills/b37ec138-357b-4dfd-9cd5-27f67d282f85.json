@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b37ec138-357b-4dfd-9cd5-27f67d282f85",
+  "path": "obliteratus",
+  "path_key": "obliteratus",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

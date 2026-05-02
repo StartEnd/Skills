@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ec3b6c4a-d403-45f4-bd66-da8525bd9f1f",
+  "path": "pend",
+  "path_key": "pend",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

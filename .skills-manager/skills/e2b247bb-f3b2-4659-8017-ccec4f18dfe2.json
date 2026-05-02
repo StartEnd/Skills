@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2b247bb-f3b2-4659-8017-ccec4f18dfe2",
+  "path": "peft-fine-tuning",
+  "path_key": "peft-fine-tuning",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5e4c2f7-c3a2-4401-bb4f-77c66410bdb6",
+  "path": "api-design",
+  "path_key": "api-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

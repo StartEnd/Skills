@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b44cb34-938f-4567-9c03-65d784ef851c",
+  "path": "Memory",
+  "path_key": "memory",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

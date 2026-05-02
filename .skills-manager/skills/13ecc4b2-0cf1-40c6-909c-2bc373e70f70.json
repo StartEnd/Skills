@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "13ecc4b2-0cf1-40c6-909c-2bc373e70f70",
+  "path": "self-improvement",
+  "path_key": "self-improvement",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

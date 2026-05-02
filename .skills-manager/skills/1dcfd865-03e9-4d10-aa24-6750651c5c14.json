@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1dcfd865-03e9-4d10-aa24-6750651c5c14",
+  "path": "godmode",
+  "path_key": "godmode",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

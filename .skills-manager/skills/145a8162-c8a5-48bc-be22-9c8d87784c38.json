@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "145a8162-c8a5-48bc-be22-9c8d87784c38",
+  "path": "source-driven-development",
+  "path_key": "source-driven-development",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

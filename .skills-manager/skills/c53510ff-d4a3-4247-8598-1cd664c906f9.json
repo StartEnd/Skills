@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c53510ff-d4a3-4247-8598-1cd664c906f9",
+  "path": "kotlin-patterns",
+  "path_key": "kotlin-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

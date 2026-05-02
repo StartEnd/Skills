@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d398abf-edf7-4b44-85ef-9eb85a2ae5e1",
+  "path": "swiftui-patterns",
+  "path_key": "swiftui-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

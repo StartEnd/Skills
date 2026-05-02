@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "46bf4edf-286d-4730-b3a8-5cb05a3afd0f",
+  "path": "connections-optimizer",
+  "path_key": "connections-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

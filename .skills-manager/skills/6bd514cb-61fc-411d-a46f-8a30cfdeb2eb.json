@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6bd514cb-61fc-411d-a46f-8a30cfdeb2eb",
+  "path": "backend-patterns",
+  "path_key": "backend-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

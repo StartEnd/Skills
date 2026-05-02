@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3e07461d-af89-4885-a9a4-cfb2c25696e3",
+  "path": "cpp-testing",
+  "path_key": "cpp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

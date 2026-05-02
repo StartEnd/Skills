@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "48b08519-a24d-4296-893a-5e1c07a8c8d1",
+  "path": "agent-sort",
+  "path_key": "agent-sort",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

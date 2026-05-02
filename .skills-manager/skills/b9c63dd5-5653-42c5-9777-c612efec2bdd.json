@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9c63dd5-5653-42c5-9777-c612efec2bdd",
+  "path": "songwriting-and-ai-music",
+  "path_key": "songwriting-and-ai-music",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

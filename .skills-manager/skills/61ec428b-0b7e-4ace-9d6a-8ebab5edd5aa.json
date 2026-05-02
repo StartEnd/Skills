@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61ec428b-0b7e-4ace-9d6a-8ebab5edd5aa",
+  "path": "configure-ecc",
+  "path_key": "configure-ecc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

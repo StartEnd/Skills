@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69486551-32cb-4300-a15f-64b19b53e264",
+  "path": "linear",
+  "path_key": "linear",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

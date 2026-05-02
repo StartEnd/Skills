@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "940de3d4-8569-4e77-90e9-b463ed4cf14e",
+  "path": "ecc-tools-cost-audit",
+  "path_key": "ecc-tools-cost-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

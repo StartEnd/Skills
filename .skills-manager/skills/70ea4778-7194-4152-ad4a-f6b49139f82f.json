@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70ea4778-7194-4152-ad4a-f6b49139f82f",
+  "path": "e2e-testing",
+  "path_key": "e2e-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

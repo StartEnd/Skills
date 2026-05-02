@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "edcd1c07-6df6-4c72-9265-258addd14e27",
+  "path": "autonew",
+  "path_key": "autonew",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

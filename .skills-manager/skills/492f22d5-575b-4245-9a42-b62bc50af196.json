@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "492f22d5-575b-4245-9a42-b62bc50af196",
+  "path": "ui-demo",
+  "path_key": "ui-demo",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

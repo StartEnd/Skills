@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1a61104-808d-455d-9487-678b31cdaa97",
+  "path": "laravel-security",
+  "path_key": "laravel-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d19771e3-bf89-4967-b0f8-3dbd2d8e6d4a",
+  "path": "git-auto-sync",
+  "path_key": "git-auto-sync",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

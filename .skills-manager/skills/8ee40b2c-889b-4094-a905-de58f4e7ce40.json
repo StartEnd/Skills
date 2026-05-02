@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8ee40b2c-889b-4094-a905-de58f4e7ce40",
+  "path": "architecture-decision-records",
+  "path_key": "architecture-decision-records",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

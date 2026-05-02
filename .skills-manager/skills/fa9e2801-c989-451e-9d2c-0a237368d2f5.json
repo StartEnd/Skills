@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa9e2801-c989-451e-9d2c-0a237368d2f5",
+  "path": "postgres-patterns",
+  "path_key": "postgres-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

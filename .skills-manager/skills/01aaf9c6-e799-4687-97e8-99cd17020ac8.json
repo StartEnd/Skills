@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "01aaf9c6-e799-4687-97e8-99cd17020ac8",
+  "path": "dotnet-patterns",
+  "path_key": "dotnet-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

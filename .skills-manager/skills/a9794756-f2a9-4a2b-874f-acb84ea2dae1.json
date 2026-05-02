@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9794756-f2a9-4a2b-874f-acb84ea2dae1",
+  "path": "prompt-optimizer",
+  "path_key": "prompt-optimizer",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

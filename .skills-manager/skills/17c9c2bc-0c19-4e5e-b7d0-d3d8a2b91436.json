@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17c9c2bc-0c19-4e5e-b7d0-d3d8a2b91436",
+  "path": "swift-protocol-di-testing",
+  "path_key": "swift-protocol-di-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

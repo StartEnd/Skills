@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f60d5d50-47ca-4c7c-a041-838b63d5db12",
+  "path": "iterative-retrieval",
+  "path_key": "iterative-retrieval",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57087b50-dd5b-43be-90e8-ae7f576d2190",
+  "path": "automation-audit-ops",
+  "path_key": "automation-audit-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

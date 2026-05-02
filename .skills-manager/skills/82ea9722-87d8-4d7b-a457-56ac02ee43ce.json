@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82ea9722-87d8-4d7b-a457-56ac02ee43ce",
+  "path": "heartmula",
+  "path_key": "heartmula",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

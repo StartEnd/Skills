@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "582eeaa4-3f34-4b29-80f2-14a4b686f6f7",
+  "path": "python-patterns",
+  "path_key": "python-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

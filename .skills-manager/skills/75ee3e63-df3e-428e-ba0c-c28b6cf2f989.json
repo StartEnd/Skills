@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "75ee3e63-df3e-428e-ba0c-c28b6cf2f989",
+  "path": "java-coding-standards",
+  "path_key": "java-coding-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

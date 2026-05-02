@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "676e1401-eea7-4606-b82f-9e2c1b177a8b",
+  "path": "modal-serverless-gpu",
+  "path_key": "modal-serverless-gpu",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

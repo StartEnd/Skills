@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d419ba0-f0af-4f68-908e-d336d62f8eb9",
+  "path": "documentation-lookup",
+  "path_key": "documentation-lookup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

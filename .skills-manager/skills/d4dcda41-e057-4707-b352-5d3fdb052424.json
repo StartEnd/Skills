@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d4dcda41-e057-4707-b352-5d3fdb052424",
+  "path": "find-nearby",
+  "path_key": "find-nearby",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

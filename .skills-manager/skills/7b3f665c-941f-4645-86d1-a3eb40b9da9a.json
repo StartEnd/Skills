@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7b3f665c-941f-4645-86d1-a3eb40b9da9a",
+  "path": "rules-distill",
+  "path_key": "rules-distill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

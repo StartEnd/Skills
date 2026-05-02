@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6d3d7d1a-5e8e-4e70-bbae-43a62d739ab2",
+  "path": "python-debugpy",
+  "path_key": "python-debugpy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

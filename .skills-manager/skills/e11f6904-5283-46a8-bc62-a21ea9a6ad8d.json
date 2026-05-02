@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e11f6904-5283-46a8-bc62-a21ea9a6ad8d",
+  "path": "workspace-surface-audit",
+  "path_key": "workspace-surface-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

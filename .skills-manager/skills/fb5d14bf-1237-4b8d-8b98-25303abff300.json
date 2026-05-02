@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb5d14bf-1237-4b8d-8b98-25303abff300",
+  "path": "pytorch-fsdp",
+  "path_key": "pytorch-fsdp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

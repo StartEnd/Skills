@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b257ad54-85db-47f3-83e3-e93a0438a77a",
+  "path": "nestjs-patterns",
+  "path_key": "nestjs-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

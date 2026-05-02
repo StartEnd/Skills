@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da0aeb0f-c6e7-40af-b42d-989a23c48243",
+  "path": "agent-introspection-debugging",
+  "path_key": "agent-introspection-debugging",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d0f3179-81c6-4075-8204-f546ea24eea8",
+  "path": "rust-patterns",
+  "path_key": "rust-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

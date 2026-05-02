@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6741164c-df5a-405c-a068-49ea0ecc7a0e",
+  "path": "touchdesigner-mcp",
+  "path_key": "touchdesigner-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

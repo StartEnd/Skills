@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "632bc571-abcb-4c21-bbd3-1b3213acacd9",
+  "path": "safety-guard",
+  "path_key": "safety-guard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

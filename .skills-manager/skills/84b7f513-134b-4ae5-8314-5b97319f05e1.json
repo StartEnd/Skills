@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84b7f513-134b-4ae5-8314-5b97319f05e1",
+  "path": "agent-payment-x402",
+  "path_key": "agent-payment-x402",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

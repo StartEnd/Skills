@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "51fd471b-9b94-4eaa-8d74-9149631e33f9",
+  "path": "markdown-converter",
+  "path_key": "markdown-converter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9aedbbf7-0de7-41eb-8098-ccae06f4c912",
+  "path": "perl-security",
+  "path_key": "perl-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

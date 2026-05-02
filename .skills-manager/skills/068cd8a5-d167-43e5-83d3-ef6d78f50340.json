@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "068cd8a5-d167-43e5-83d3-ef6d78f50340",
+  "path": "canary-watch",
+  "path_key": "canary-watch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

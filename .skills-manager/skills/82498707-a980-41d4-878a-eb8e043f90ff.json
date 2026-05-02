@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "82498707-a980-41d4-878a-eb8e043f90ff",
+  "path": "planning-and-task-breakdown",
+  "path_key": "planning-and-task-breakdown",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

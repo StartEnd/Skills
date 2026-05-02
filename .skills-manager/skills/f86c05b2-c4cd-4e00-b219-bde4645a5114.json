@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f86c05b2-c4cd-4e00-b219-bde4645a5114",
+  "path": "jpa-patterns",
+  "path_key": "jpa-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

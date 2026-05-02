@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ceb417bf-b8b8-49dc-afb2-01949dee9be8",
+  "path": "context-budget",
+  "path_key": "context-budget",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

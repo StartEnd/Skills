@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1493a73d-4d53-43f8-aecb-1f425dc66fd6",
+  "path": "knowledge-ops",
+  "path_key": "knowledge-ops",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

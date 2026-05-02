@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "427f08d2-dc42-4775-8818-ef95ffea887e",
+  "path": "hexagonal-architecture",
+  "path_key": "hexagonal-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

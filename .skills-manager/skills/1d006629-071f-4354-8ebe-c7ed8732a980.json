@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1d006629-071f-4354-8ebe-c7ed8732a980",
+  "path": "foundation-models-on-device",
+  "path_key": "foundation-models-on-device",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

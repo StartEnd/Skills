@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "281b0d6a-c43d-4f9a-8a47-91c557b6c22d",
+  "path": "autonomous-agent-harness",
+  "path_key": "autonomous-agent-harness",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

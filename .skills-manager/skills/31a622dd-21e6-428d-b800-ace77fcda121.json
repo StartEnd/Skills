@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "31a622dd-21e6-428d-b800-ace77fcda121",
+  "path": "nanoclaw-repl",
+  "path_key": "nanoclaw-repl",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

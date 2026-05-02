@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "09bdb21d-d546-4599-8f6d-9293d0a10980",
+  "path": "agent-harness-construction",
+  "path_key": "agent-harness-construction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

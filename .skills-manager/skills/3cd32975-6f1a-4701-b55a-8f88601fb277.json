@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3cd32975-6f1a-4701-b55a-8f88601fb277",
+  "path": "fal-ai-media",
+  "path_key": "fal-ai-media",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

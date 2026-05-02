@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "07fab703-26bb-493b-a738-f4d62976aa34",
+  "path": "django-verification",
+  "path_key": "django-verification",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

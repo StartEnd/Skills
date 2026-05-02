@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8d5bcd9-87f1-4d79-a028-46e4906b76ac",
+  "path": "github-auth",
+  "path_key": "github-auth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

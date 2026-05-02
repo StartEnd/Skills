@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b305bad8-75ca-46ac-b134-b81c1dffec00",
+  "path": "continuous-learning-v2",
+  "path_key": "continuous-learning-v2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "592a1293-4c9f-44b8-9179-30d10b0ba443",
+  "path": "opensource-pipeline",
+  "path_key": "opensource-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

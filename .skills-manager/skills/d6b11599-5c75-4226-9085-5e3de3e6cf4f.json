@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6b11599-5c75-4226-9085-5e3de3e6cf4f",
+  "path": "cpp-coding-standards",
+  "path_key": "cpp-coding-standards",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

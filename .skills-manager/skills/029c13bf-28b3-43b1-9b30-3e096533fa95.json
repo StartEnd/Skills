@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "029c13bf-28b3-43b1-9b30-3e096533fa95",
+  "path": "hookify-rules",
+  "path_key": "hookify-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

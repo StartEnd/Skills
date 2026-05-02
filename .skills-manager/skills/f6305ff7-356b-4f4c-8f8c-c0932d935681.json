@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f6305ff7-356b-4f4c-8f8c-c0932d935681",
+  "path": "android-clean-architecture",
+  "path_key": "android-clean-architecture",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

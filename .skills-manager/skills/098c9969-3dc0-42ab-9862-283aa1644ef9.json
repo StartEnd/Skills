@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "098c9969-3dc0-42ab-9862-283aa1644ef9",
+  "path": "obsidian",
+  "path_key": "obsidian",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

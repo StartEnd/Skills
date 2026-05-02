@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ca7c9fc9-c16f-4e95-8bae-9a6b12d9225c",
+  "path": "deployment-patterns",
+  "path_key": "deployment-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

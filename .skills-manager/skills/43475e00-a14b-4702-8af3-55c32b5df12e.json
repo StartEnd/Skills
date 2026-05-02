@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "43475e00-a14b-4702-8af3-55c32b5df12e",
+  "path": "codex",
+  "path_key": "codex",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

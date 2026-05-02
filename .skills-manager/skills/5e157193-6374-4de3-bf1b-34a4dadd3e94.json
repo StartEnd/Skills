@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e157193-6374-4de3-bf1b-34a4dadd3e94",
+  "path": "tdd-workflow",
+  "path_key": "tdd-workflow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f89cda71-83de-4c58-82e4-c3664a6002c4",
+  "path": "laravel-plugin-discovery",
+  "path_key": "laravel-plugin-discovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

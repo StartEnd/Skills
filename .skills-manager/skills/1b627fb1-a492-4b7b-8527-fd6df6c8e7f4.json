@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1b627fb1-a492-4b7b-8527-fd6df6c8e7f4",
+  "path": "debugging-hermes-tui-commands",
+  "path_key": "debugging-hermes-tui-commands",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

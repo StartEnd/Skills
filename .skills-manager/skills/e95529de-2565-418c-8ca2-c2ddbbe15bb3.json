@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e95529de-2565-418c-8ca2-c2ddbbe15bb3",
+  "path": "django-patterns",
+  "path_key": "django-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

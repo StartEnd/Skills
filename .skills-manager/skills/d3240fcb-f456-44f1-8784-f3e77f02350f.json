@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3240fcb-f456-44f1-8784-f3e77f02350f",
+  "path": "agentic-engineering",
+  "path_key": "agentic-engineering",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

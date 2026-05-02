@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1560800-fbdb-4d34-87e9-69c41094d353",
+  "path": "p5js",
+  "path_key": "p5js",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

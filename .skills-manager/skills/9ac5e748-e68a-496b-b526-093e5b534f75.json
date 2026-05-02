@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9ac5e748-e68a-496b-b526-093e5b534f75",
+  "path": "jupyter-live-kernel",
+  "path_key": "jupyter-live-kernel",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

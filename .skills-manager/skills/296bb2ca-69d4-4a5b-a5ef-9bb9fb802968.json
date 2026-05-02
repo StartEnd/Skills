@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "296bb2ca-69d4-4a5b-a5ef-9bb9fb802968",
+  "path": "audiocraft-audio-generation",
+  "path_key": "audiocraft-audio-generation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

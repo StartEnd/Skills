@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0b49ef1-feb1-49c6-be21-4a9bc48a8c6f",
+  "path": "visa-doc-translate",
+  "path_key": "visa-doc-translate",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

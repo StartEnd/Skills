@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "23c6cdcd-0f8c-4581-857b-738279f5aaf5",
+  "path": "ping",
+  "path_key": "ping",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

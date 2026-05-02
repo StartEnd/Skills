@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a06ce36-6cc8-41bc-803a-fb5cad51b3af",
+  "path": "kotlin-exposed-patterns",
+  "path_key": "kotlin-exposed-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

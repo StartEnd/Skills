@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e5037d19-a9ee-4fc8-8aab-0bcd6712a0a9",
+  "path": "mcporter",
+  "path_key": "mcporter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

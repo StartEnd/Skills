@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "faf515f8-778e-4fac-bef1-c667d41f408f",
+  "path": "verification-loop",
+  "path_key": "verification-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

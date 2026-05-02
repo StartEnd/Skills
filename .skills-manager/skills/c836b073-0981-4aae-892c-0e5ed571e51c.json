@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c836b073-0981-4aae-892c-0e5ed571e51c",
+  "path": "strategic-compact",
+  "path_key": "strategic-compact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

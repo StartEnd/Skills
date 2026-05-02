@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d1102804-1f1f-4343-a0aa-93f07abc3317",
+  "path": "code-tour",
+  "path_key": "code-tour",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

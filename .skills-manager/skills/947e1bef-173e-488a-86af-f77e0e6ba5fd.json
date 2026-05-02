@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "947e1bef-173e-488a-86af-f77e0e6ba5fd",
+  "path": "conversation-audit",
+  "path_key": "conversation-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

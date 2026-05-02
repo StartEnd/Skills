@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0fe97942-551c-45cd-99b8-600b07cc78a4",
+  "path": "design-reference",
+  "path_key": "design-reference",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

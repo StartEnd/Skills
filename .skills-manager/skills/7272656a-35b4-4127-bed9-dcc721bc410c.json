@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7272656a-35b4-4127-bed9-dcc721bc410c",
+  "path": "springboot-tdd",
+  "path_key": "springboot-tdd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

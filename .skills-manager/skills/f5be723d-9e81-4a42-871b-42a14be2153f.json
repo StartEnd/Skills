@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f5be723d-9e81-4a42-871b-42a14be2153f",
+  "path": "debugging-and-error-recovery",
+  "path_key": "debugging-and-error-recovery",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

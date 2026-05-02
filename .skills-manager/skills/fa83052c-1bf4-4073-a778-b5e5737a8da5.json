@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fa83052c-1bf4-4073-a778-b5e5737a8da5",
+  "path": "gguf-quantization",
+  "path_key": "gguf-quantization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

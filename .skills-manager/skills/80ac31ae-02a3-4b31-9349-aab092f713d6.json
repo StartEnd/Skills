@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "80ac31ae-02a3-4b31-9349-aab092f713d6",
+  "path": "api-connector-builder",
+  "path_key": "api-connector-builder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

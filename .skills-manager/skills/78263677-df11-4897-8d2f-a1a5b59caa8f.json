@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78263677-df11-4897-8d2f-a1a5b59caa8f",
+  "path": "content-hash-cache-pattern",
+  "path_key": "content-hash-cache-pattern",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

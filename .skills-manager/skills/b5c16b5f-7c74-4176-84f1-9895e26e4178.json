@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b5c16b5f-7c74-4176-84f1-9895e26e4178",
+  "path": "council",
+  "path_key": "council",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

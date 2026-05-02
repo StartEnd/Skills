@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0e8fd65e-cc9d-4aa2-bbe7-471637850a13",
+  "path": "mcp-server-patterns",
+  "path_key": "mcp-server-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

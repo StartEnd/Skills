@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f67a306-f4b0-42a2-961b-2fc5acef625b",
+  "path": "research-paper-writing",
+  "path_key": "research-paper-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

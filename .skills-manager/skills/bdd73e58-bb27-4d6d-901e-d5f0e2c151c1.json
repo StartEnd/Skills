@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdd73e58-bb27-4d6d-901e-d5f0e2c151c1",
+  "path": "compose-multiplatform-patterns",
+  "path_key": "compose-multiplatform-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

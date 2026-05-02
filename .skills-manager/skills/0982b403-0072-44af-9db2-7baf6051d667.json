@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0982b403-0072-44af-9db2-7baf6051d667",
+  "path": "plankton-code-quality",
+  "path_key": "plankton-code-quality",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c55b41d3-f8cc-42b7-892e-a71993e076d1",
+  "path": "swift-actor-persistence",
+  "path_key": "swift-actor-persistence",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

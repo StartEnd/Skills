@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9c2ee42-9cc0-47e4-8659-8a25af29a704",
+  "path": "security-bounty-hunter",
+  "path_key": "security-bounty-hunter",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

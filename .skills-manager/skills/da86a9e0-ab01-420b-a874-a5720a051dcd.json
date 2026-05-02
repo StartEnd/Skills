@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "da86a9e0-ab01-420b-a874-a5720a051dcd",
+  "path": "django-security",
+  "path_key": "django-security",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

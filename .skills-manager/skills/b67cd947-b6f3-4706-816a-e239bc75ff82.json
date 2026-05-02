@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b67cd947-b6f3-4706-816a-e239bc75ff82",
+  "path": "santa-method",
+  "path_key": "santa-method",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

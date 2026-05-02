@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef1e49e2-374e-4fdf-8136-e69eb5d3c5fb",
+  "path": "content-research",
+  "path_key": "content-research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

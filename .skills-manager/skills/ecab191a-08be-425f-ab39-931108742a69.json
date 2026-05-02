@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecab191a-08be-425f-ab39-931108742a69",
+  "path": "security-and-hardening",
+  "path_key": "security-and-hardening",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

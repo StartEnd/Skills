@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3eec005d-392e-42d8-b04c-a2c08545e634",
+  "path": "ai-regression-testing",
+  "path_key": "ai-regression-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

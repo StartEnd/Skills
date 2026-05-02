@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b549427b-84fd-4fe5-9bef-95daccf98373",
+  "path": "dart-flutter-patterns",
+  "path_key": "dart-flutter-patterns",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

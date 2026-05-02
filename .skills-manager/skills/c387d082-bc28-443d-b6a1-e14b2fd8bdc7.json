@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c387d082-bc28-443d-b6a1-e14b2fd8bdc7",
+  "path": "token-budget-advisor",
+  "path_key": "token-budget-advisor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

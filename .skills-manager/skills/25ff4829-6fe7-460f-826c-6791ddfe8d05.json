@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25ff4829-6fe7-460f-826c-6791ddfe8d05",
+  "path": "tp",
+  "path_key": "tp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

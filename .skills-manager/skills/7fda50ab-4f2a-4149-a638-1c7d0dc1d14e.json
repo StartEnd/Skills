@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fda50ab-4f2a-4149-a638-1c7d0dc1d14e",
+  "path": "continuous-agent-loop",
+  "path_key": "continuous-agent-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9468cc4-6028-4ea2-8b20-d7b418f633a0",
+  "path": "findmy",
+  "path_key": "findmy",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

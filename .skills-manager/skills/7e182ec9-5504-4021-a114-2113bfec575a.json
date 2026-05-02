@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7e182ec9-5504-4021-a114-2113bfec575a",
+  "path": "liquid-glass-design",
+  "path_key": "liquid-glass-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

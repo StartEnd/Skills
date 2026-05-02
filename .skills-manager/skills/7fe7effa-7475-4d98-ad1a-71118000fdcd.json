@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7fe7effa-7475-4d98-ad1a-71118000fdcd",
+  "path": "dmux-workflows",
+  "path_key": "dmux-workflows",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

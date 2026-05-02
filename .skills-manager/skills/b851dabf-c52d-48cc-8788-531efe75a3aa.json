@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b851dabf-c52d-48cc-8788-531efe75a3aa",
+  "path": "csharp-testing",
+  "path_key": "csharp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8d3f84d-7b27-4bc3-9cba-471c96b4ece1",
+  "path": "database-migrations",
+  "path_key": "database-migrations",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
