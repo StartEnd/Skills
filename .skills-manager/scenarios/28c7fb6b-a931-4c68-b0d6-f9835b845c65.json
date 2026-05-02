@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "28c7fb6b-a931-4c68-b0d6-f9835b845c65",
+  "name": "review-debug",
+  "description": "查 bug、跑回归、做 review、定位问题",
+  "icon": "notebook-pen",
+  "sort_order": 999
+}

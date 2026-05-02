@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "d6ac944c-7a35-4c99-9782-21cc3996ced8",
+  "name": "Base Core",
+  "description": "Default startup scenario",
+  "icon": "briefcase",
+  "sort_order": 0
+}

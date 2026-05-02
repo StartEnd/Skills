@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "5208c6c0-0728-4eb7-b8bc-59907fe0c0e4",
+  "name": "frontend-web",
+  "description": "页面实现、交互调试、界面审查、设计参考",
+  "icon": "code-2",
+  "sort_order": 999
+}
